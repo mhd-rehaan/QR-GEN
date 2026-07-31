@@ -1,0 +1,147 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    width:380px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,0.2);
+}
+
+h1{
+    color:#333;
+    margin-bottom:10px;
+}
+
+p{
+    color:#777;
+    margin-bottom:25px;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    border:2px solid #ddd;
+    border-radius:10px;
+    font-size:16px;
+    outline:none;
+}
+
+input:focus{
+    border-color:#667eea;
+}
+
+button{
+    width:100%;
+    margin-top:20px;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#667eea;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#4d5fd3;
+}
+
+#imgBox{
+    margin-top:25px;
+}
+
+#qrImage{
+    max-width:220px;
+}
+#clearBtn{
+    background:#ff4d4d;
+    margin-top:10px;
+}
+
+#clearBtn:hover{
+    background:#e63939;
+}
+#downloadBtn{
+    background:#28a745;
+    margin-top:10px;
+}
+
+#downloadBtn:hover{
+    background:#218838;
+}
+#loading{
+    display:none;
+    color:#667eea;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+#qrImage{
+    display:none;
+    max-width:220px;
+    margin:auto;
+}
+#copyBtn{
+    background:#6f42c1;
+    margin-top:10px;
+}
+
+#copyBtn:hover{
+    background:#5a32a3;
+}
+#themeBtn{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#222;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    margin-bottom:20px;
+}
+
+#themeBtn:hover{
+    background:#444;
+}
+.dark{
+    background:linear-gradient(135deg,#1a1a1a,#333);
+}
+
+.dark .container{
+    background:#2d2d2d;
+}
+
+.dark h1{
+    color:white;
+}
+
+.dark p{
+    color:#ccc;
+}
+
+.dark input{
+    background:#444;
+    color:white;
+    border:2px solid #666;
+}
+
+.dark input::placeholder{
+    color:#bbb;
+}
