@@ -19,7 +19,7 @@ A modern QR Code Generator built using HTML, CSS, and JavaScript.
 
 ## Live Demo
 
-(Add your GitHub Pages link here once it's live.)
+(https://mhd-rehaan.github.io/QR-GEN/)
 
 ## Author
 
